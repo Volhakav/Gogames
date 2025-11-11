@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .block {
+      background-color: lightblue;
+      border: 2px solid blue;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+
+    .inline {
+      background-color: lightcoral;
+      border: 2px dashed red;
+      padding: 5px;
+    }
+  </style>
+</head>
+<body>
+    <div style="background: lightblue;">
+        Это div
+    </div>
+    <div style="background: pink;">
+    А это другой div
+    </div>
+     <span style="background: yellow;">span</span> 
+    <div style="background: lightblue;">Это div</div>
+    <p style="background: pink;">Это параграф</p>
+
+     <h2>Блочные элементы</h2>
+  <div class="block">Это первый DIV</div>
+  <div class="block">Это второй DIV</div>
+  <p class="block">А это параграф (тоже блочный)</p>
+
+  <h2>Строчные элементы</h2>
+  <p>
+    Это обычный текст, а вот 
+    <span class="inline">строчный элемент</span> 
+    и ещё один 
+    <span class="inline">строчный элемент</span>.
+  </p>
+
+  <div style="position: absolute; top: 550px; left: 50px; background: lightblue; width: 200px; height: 200px;">
+  Родитель (absolute)
+  <div style="position: absolute; top: 20px; left: 20px; background: coral; width: 100px; height: 100px;">
+    Дочерний (absolute)
+  </div>
+</div>
+
+<div style="position: relative; background: lightgreen; width: 200px; height: 200px;">
+  Родитель (relative)
+  <div style="position: absolute; top: 20px; left: 20px; background: orange; width: 100px; height: 100px;">
+    Дочерний (absolute)
+  </div>
+</div>
+
+
+
+
+</body>
+</html>

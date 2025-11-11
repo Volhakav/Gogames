@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Визуализация позиционирования</title>
+<style>
+  body {
+    font-family: sans-serif;
+    margin: 0;
+    height: 2000px;
+  }
+
+  .container {
+    border: 3px solid #333;
+    margin: 20px;
+    padding: 20px;
+    height: 200px;
+    position: relative;
+    font-weight: bold;
+    color: white;
+  }
+
+  .child {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: white;
+    border: 2px solid black;
+  }
+
+  .relative { background-color: steelblue; }
+  .absolute { background-color: tomato; }
+  .fixed { background-color: mediumseagreen; }
+  .sticky { background-color: orange; top: 0; }
+</style>
+</head>
+<body>
+
+<h2>1️⃣ Relative parent + Absolute child</h2>
+<div class="container relative">
+  Родитель (relative)
+  <div class="child absolute" style="position:absolute; top:20px; left:20px;">
+    Absolute
+  </div>
+</div>
+
+<h2>2️⃣ Absolute parent + Absolute child</h2>
+<div class="container absolute" style="position:absolute; top:300px; left:20px; background:#888;">
+  Родитель (absolute)
+  <div class="child absolute" style="top:10px; left:10px;">
+    Absolute
+  </div>
+</div>
+
+<h2>3️⃣ Relative parent + Fixed child</h2>
+<div class="container relative" style="background:#555;">
+  Родитель (relative)
+  <div class="child fixed" style="bottom:20px; right:20px;">
+    Fixed
+  </div>
+</div>
+
+<h2>4️⃣ Relative parent + Sticky child</h2>
+<div class="container relative" style="height:400px; background:#444;">
+  Родитель (relative)
+  <div class="child sticky">
+    Sticky
+  </div>
+  <p style="color:black;">Прокрути страницу — оранжевый блок “прилипает” к верху родителя.</p>
+  <p style="color:black;">Достаточно длинный контент, чтобы можно было скроллить...</p>
+  <p style="color:black;">Еще немного текста...</p>
+</div>
+
+<h2>5️⃣ Absolute parent + Sticky child</h2>
+<div class="container absolute" style="top:750px; left:20px; background:#999;">
+  Родитель (absolute)
+  <div class="child sticky">
+    Sticky
+  </div>
+  <p style="color:black;">Sticky ограничен границами родителя с absolute.</p>
+</div>
+
+</body>
+</html>

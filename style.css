@@ -1,0 +1,107 @@
+@font-face {
+  font-family: 'Josefin Sans';
+  src: url('./fonts/Josefin_Sans/static/JosefinSans-Regular.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Josefin Sans';
+  src: url('./fonts/static/JosefinSans-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+body{
+    background-color: #FFE6D7;
+    font-family: 'Josefin Sans', sans-serif;
+    padding: 0 100px;
+
+}
+.header{
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  z-index: 100;
+}
+.header__wrapper{
+    display: flex;
+    position: fixed;
+    text-align: center;
+    align-items: center;
+    width: 100%;
+    margin-bottom: auto; 
+}
+
+#nav-menu{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    width: 50%;
+    margin-right: 100px;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    padding-left: 100px;
+    list-style: none;
+    gap: 52px;
+}
+
+.menu-item{
+    text-decoration: none;
+    color: #446381;
+    font-size: 18px;
+    line-height: 24px;
+}
+
+.nav_button {
+    background: linear-gradient(to right, #4499D9, #7367BE);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    text-align: center;
+    cursor: pointer;
+    transition: opacity 0.3s;
+    line-height: 24px;
+    width: 207px;
+    height: 50px;
+}
+
+.banner_main{
+    display: flex;
+    margin-top: 50px;
+    
+    
+}
+
+.banner_main h6{
+    color: #446381;
+    font-weight: 500px;
+    font-size: 23px; 
+  
+}
+
+.banner_main h3{
+    color: #EB8382;
+    font-weight: 700px;
+    font-size: 68px;
+    margin: 0;
+}
+
+.banner_main span{
+    color:#446381;
+}
+
+.banner_main p{
+    color: #826F8C;
+    font-size: 18px;
+    line-height: 29px;
+    width: 100%;
+    text-align: justify;
+}
+#person{
+    margin-left: 50px;
+}
