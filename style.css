@@ -13,11 +13,17 @@
 }
 
 body{
+    background-image: 
+  linear-gradient(rgba(255, 230, 215, 0.97), rgba(255, 230, 215, 0.97)),
+  url('./img/background.jpg');
+    background-size: cover;
+    background-position: center;
     background-color: #FFE6D7;
     font-family: 'Josefin Sans', sans-serif;
-    padding: 0 100px;
+    margin: 0 100px;
 
 }
+
 .header{
   top: 0;
   left: 0;
@@ -27,19 +33,17 @@ body{
 }
 .header__wrapper{
     display: flex;
-    position: fixed;
     text-align: center;
     align-items: center;
     width: 100%;
     margin-bottom: auto; 
+    justify-content: space-between;
 }
 
 #nav-menu{
     display: flex;
     justify-content: center;
-    gap: 30px;
-    width: 50%;
-    margin-right: 100px;
+    gap: 30px;  
 }
 
 .menu{
@@ -74,28 +78,27 @@ body{
     display: flex;
     margin-top: 50px;
     
-    
 }
 
-.banner_main h6{
+.banner_text h6{
     color: #446381;
     font-weight: 500px;
     font-size: 23px; 
   
 }
 
-.banner_main h3{
+.banner_text h3{
     color: #EB8382;
     font-weight: 700px;
     font-size: 68px;
     margin: 0;
 }
 
-.banner_main span{
+.banner_text span{
     color:#446381;
 }
 
-.banner_main p{
+.banner_text p{
     color: #826F8C;
     font-size: 18px;
     line-height: 29px;
@@ -104,4 +107,52 @@ body{
 }
 #person{
     margin-left: 50px;
+}
+
+.vr__section{
+    background-color: #FFE6D7;
+    display: flex;
+    margin-top: 50px;
+    padding-top: 50px;
+}
+.vr_img{
+    margin-right: 75px;
+}
+
+#vr__man {
+  position: absolute; 
+  width: 873.74px;
+  height: 498.80px;
+  top: 826px;
+  left: 1150px;
+  transform: rotate(318deg); 
+  opacity: 0.1; 
+  pointer-events: none; 
+}
+
+.PS__section{
+    background-color: #FFE6D7;
+    display: flex;
+    margin-top: 50px;
+    padding-top: 50px;
+}
+
+#PS__img{
+    margin-left: 75px;
+}
+.choose__title{
+    text-align: center;
+}
+.choose__title h6{
+    color: #446381;
+    font-weight: 500px;
+    font-size: 23px; 
+  
+}
+
+.choose__title h3{
+    color: #EB8382;
+    font-weight: 700px;
+    font-size: 68px;
+    margin: 0;
 }
